@@ -73,11 +73,11 @@ As time permits I'll be adding further individual challenge write ups for all th
 </details>
 
 <details>
-  <summary>Web Exploitation (2 solutions)</summary>
+  <summary>Web Exploitation (3 solutions)</summary>
 
 * Credential Stuffing (Unsolved)
 * Fool the Lockout (Unsolved)
-* Hashgate (Unsolved)
+* **[Hashgate](Web%20Exploitation/Hashgate/Hashgate.md) (Solved)**
 * No FA (Unsolved)
 * North-South (Unsolved)
 * **[Old Sessions](Web%20Exploitation/Old%20Sessions/Old%20Sessions.md) (Solved)**
