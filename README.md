@@ -49,9 +49,24 @@ As time permits I'll be adding further individual challenge write ups for all th
 </details>
 
 <details>
-  <summary>General Skills (0 solutions)</summary>
-
-* ? (Unsolved)
+  <summary>General Skills (3 solutions)</summary>
+* **[Undo](General%20Skills/Undo/Undo.md) (Solved)**
+* **[MY GIT](General%20Skills/MY%20GIT/MY%20GIT.md) (Solved)**
+* **[bytemancy 1](General%20Skills/bytemancy%201/bytemancy%201.md) (Solved)**
+* Printer Shares (Unsolved)
+* ping-cmd (Unsolved)
+* bytemancy 0 (Unsolved)
+* Piece by Piece (Unsolved)
+* SUDO MAKE ME A SANDWICH (Unsolved)
+* Password Profiler (Unsolved)
+* MultiCode (Unsolved)
+* Failure Failure (Unsolved)
+* ABSOLUTE NANO (Unsolved)
+* KSECRETS (Unsolved)
+* bytemancy 3 (Unsolved)
+* bytemancy 2 (Unsolved)
+* Printer Shares 3 (Unsolved)
+* Printer Shares 2 (Unsolved)
 
 </details>
 
