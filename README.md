@@ -50,6 +50,7 @@ As time permits I'll be adding further individual challenge write ups for all th
 
 <details>
   <summary>General Skills (3 solutions)</summary>
+
 * **[Undo](General%20Skills/Undo/Undo.md) (Solved)**
 * **[MY GIT](General%20Skills/MY%20GIT/MY%20GIT.md) (Solved)**
 * **[bytemancy 1](General%20Skills/bytemancy%201/bytemancy%201.md) (Solved)**
