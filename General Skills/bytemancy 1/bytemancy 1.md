@@ -39,9 +39,9 @@ Inspecting the provided `app.py` source file:
         print(e)
         break
 
-The challenge is expecting a series of 1,751 `e` (`101` or `0x65`) characters as an unbroken input string.
+In the same fashion as [bytemancy 0](../bytemancy%200/bytemancy%200.md) this challenge is expecting a series of 1,751 `e` (`101` or `0x65`) characters as an unbroken input string.
 
-Python can be easily use on the commandline to generate the required input:
+Using python on the command-line again to generate the required input with minor modification to increase 3 to 1,751 from [bytemancy 0](../bytemancy%200/bytemancy%200.md) :
 
     $ python3 -c '(print("\x65" * 1751))' | nc chatelaine.cylabacademy.net 49145
     ⊹──────[ BYTEMANCY-1 ]──────⊹
