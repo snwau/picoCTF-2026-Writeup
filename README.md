@@ -49,7 +49,7 @@ As time permits I'll be adding further individual challenge write ups for all th
 </details>
 
 <details>
-  <summary>General Skills (13 solutions)</summary>
+  <summary>General Skills (15 solutions)</summary>
 
 * **[Undo](General%20Skills/Undo/Undo.md) (Solved)**
 * **[MY GIT](General%20Skills/MY%20GIT/MY%20GIT.md) (Solved)**
@@ -65,8 +65,8 @@ As time permits I'll be adding further individual challenge write ups for all th
 * **[ABSOLUTE NANO](General%20Skills/ABSOLUTE%20NANO/ABSOLUTE%20NANO.md) (Solved)**
 * KSECRETS (Unsolved)
 * **[bytemancy 3](General%20Skills/bytemancy%203/bytemancy%203.md) (Solved)**
-* bytemancy 2 (Unsolved)
-* Printer Shares 3 (Unsolved)
+* **[bytemancy 2](General%20Skills/bytemancy%202/bytemancy%202.md) (Solved)**
+* **[Printer Shares 3](General%20Skills/Printer%20Shares%203/Printer%20Shares%203.md) (Solved)**
 * Printer Shares 2 (Unsolved)
 
 </details>
