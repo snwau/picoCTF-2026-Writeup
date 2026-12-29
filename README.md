@@ -49,7 +49,7 @@ As time permits I'll be adding further individual challenge write ups for all th
 </details>
 
 <details>
-  <summary>General Skills (10 solutions)</summary>
+  <summary>General Skills (11 solutions)</summary>
 
 * **[Undo](General%20Skills/Undo/Undo.md) (Solved)**
 * **[MY GIT](General%20Skills/MY%20GIT/MY%20GIT.md) (Solved)**
@@ -61,7 +61,7 @@ As time permits I'll be adding further individual challenge write ups for all th
 * **[SUDO MAKE ME A SANDWICH](General%20Skills/SUDO%20MAKE%20ME%20A%20SANDWICH/SUDO%20MAKE%20ME%20A%20SANDWICH.md) (Solved)**
 * **[Password Profiler](General%20Skills/Password%20Profiler/Password%20Profiler.md) (Solved)**
 * **[MultiCode](General%20Skills/MultiCode/MultiCode.md) (Solved)**
-* Failure Failure (Unsolved)
+* **[Failure Failure](General%20Skills/Failure%20Failure/Failure%20Failure.md) (Solved)**
 * ABSOLUTE NANO (Unsolved)
 * KSECRETS (Unsolved)
 * bytemancy 3 (Unsolved)
