@@ -42,9 +42,16 @@ As time permits I'll be adding further individual challenge write ups for all th
 </details>
 
 <details>
-  <summary>Forensics (0 solutions)</summary>
+  <summary>Forensics (1 solution)</summary>
 
-* ? (Unsolved)
+* **[Binary Digits](Forensics/Binary%20Digits/Binary%20Digits.md) (Solved)**
+* Timeline 0 (Unsolved)
+* Timeline 1 (Unsolved)
+* Rogue Tower (Unsolved)
+* Forensics Git 0 (Unsolved)
+* Forensics Git 1 (Unsolved)
+* Forensics Git 2 (Unsolved)
+* DISK0 4 (Unsolved)
 
 </details>
 
