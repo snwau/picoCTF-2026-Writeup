@@ -56,14 +56,15 @@ As time permits I'll be adding further individual challenge write ups for all th
 </details>
 
 <details>
-  <summary>General Skills (15 solutions)</summary>
+  <summary>General Skills (16 solutions)</summary>
 
 * **[Undo](General%20Skills/Undo/Undo.md) (Solved)**
 * **[MY GIT](General%20Skills/MY%20GIT/MY%20GIT.md) (Solved)**
-* **[bytemancy 1](General%20Skills/bytemancy%201/bytemancy%201.md) (Solved)**
-* **[Printer Shares](General%20Skills/Printer%20Shares/Printer%20Shares.md) (Solved)**
-* **[ping-cmd](General%20Skills/ping-cmd/ping-cmd.md) (Solved)**
 * **[bytemancy 0](General%20Skills/bytemancy%200/bytemancy%200.md) (Solved)**
+* **[bytemancy 1](General%20Skills/bytemancy%201/bytemancy%201.md) (Solved)**
+* **[bytemancy 2](General%20Skills/bytemancy%202/bytemancy%202.md) (Solved)**
+* **[bytemancy 3](General%20Skills/bytemancy%203/bytemancy%203.md) (Solved)**
+* **[ping-cmd](General%20Skills/ping-cmd/ping-cmd.md) (Solved)**
 * **[Piece by Piece](General%20Skills/Piece%20by%20Piece/Piece%20by%20Piece.md) (Solved)**
 * **[SUDO MAKE ME A SANDWICH](General%20Skills/SUDO%20MAKE%20ME%20A%20SANDWICH/SUDO%20MAKE%20ME%20A%20SANDWICH.md) (Solved)**
 * **[Password Profiler](General%20Skills/Password%20Profiler/Password%20Profiler.md) (Solved)**
@@ -71,10 +72,9 @@ As time permits I'll be adding further individual challenge write ups for all th
 * **[Failure Failure](General%20Skills/Failure%20Failure/Failure%20Failure.md) (Solved)**
 * **[ABSOLUTE NANO](General%20Skills/ABSOLUTE%20NANO/ABSOLUTE%20NANO.md) (Solved)**
 * KSECRETS (Unsolved)
-* **[bytemancy 3](General%20Skills/bytemancy%203/bytemancy%203.md) (Solved)**
-* **[bytemancy 2](General%20Skills/bytemancy%202/bytemancy%202.md) (Solved)**
+* **[Printer Shares](General%20Skills/Printer%20Shares/Printer%20Shares.md) (Solved)**
+* **[Printer Shares 2](General%20Skills/Printer%20Shares%202/Printer%20Shares%202.md) (Solved)**
 * **[Printer Shares 3](General%20Skills/Printer%20Shares%203/Printer%20Shares%203.md) (Solved)**
-* Printer Shares 2 (Unsolved)
 
 </details>
 
